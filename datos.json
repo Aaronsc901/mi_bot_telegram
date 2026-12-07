@@ -67,7 +67,7 @@
           "activar_fin": "14:30",
           "rango_inicio": "14:30",
           "rango_fin": "18:30",
-          "jugada": ["18","21","24"]
+          "jugada": ["18","24","05"]
         }
       ]
     },
