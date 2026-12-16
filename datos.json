@@ -11,21 +11,21 @@
           "activar_fin": "08:59",
           "rango_inicio": "08:00",
           "rango_fin": "12:00",
-          "jugada": ["40","18","58","21"]
+          "jugada": ["53","44","62","63"]
         },
         {
           "activar_inicio": "12:30",
           "activar_fin": "13:00",
           "rango_inicio": "13:00",
           "rango_fin": "15:00",
-          "jugada": ["24","01","37","23"]
+          "jugada": ["71","35","64","75"]
         },
         {
           "activar_inicio": "15:30",
           "activar_fin": "15:59",
           "rango_inicio": "16:00",
           "rango_fin": "19:00",
-          "jugada": ["62","74","63","55"]
+          "jugada": ["03","30","24","27"]
         }
       ]
     },
@@ -81,21 +81,21 @@
           "activar_fin": "08:00",
           "rango_inicio": "08:00",
           "rango_fin": "11:00",
-          "jugada": ["36","24","21","17"]
+          "jugada": ["10","08","07","02"]
         },
         {
           "activar_inicio": "11:30",
           "activar_fin": "12:00",
           "rango_inicio": "12:00",
           "rango_fin": "16:00",
-          "jugada": ["16","15","23","36"]
+          "jugada": ["26","24","30","16"]
         },
         {
           "activar_inicio": "16:30",
           "activar_fin": "17:00",
           "rango_inicio": "17:00",
           "rango_fin": "19:00",
-          "jugada": ["11","10","01","02"]
+          "jugada": ["13","25","18"]
         }
       ]
     }
