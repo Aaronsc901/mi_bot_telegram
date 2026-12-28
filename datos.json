@@ -18,7 +18,7 @@
           "activar_fin": "13:00",
           "rango_inicio": "13:00",
           "rango_fin": "15:00",
-          "jugada": ["48","49","59"]
+          "jugada": ["48","49","59","33"]
         },
         {
           "activar_inicio": "15:30",
