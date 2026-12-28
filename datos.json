@@ -18,7 +18,7 @@
           "activar_fin": "13:00",
           "rango_inicio": "13:00",
           "rango_fin": "15:00",
-          "jugada": ["48","49","58","59"]
+          "jugada": ["48","49","59"]
         },
         {
           "activar_inicio": "15:30",
@@ -81,7 +81,7 @@
           "activar_fin": "08:00",
           "rango_inicio": "08:00",
           "rango_fin": "11:00",
-          "jugada": ["34","0","00","19"]
+          "jugada": ["34","0","00","24"]
         },
         {
           "activar_inicio": "11:30",
@@ -95,7 +95,7 @@
           "activar_fin": "17:00",
           "rango_inicio": "17:00",
           "rango_fin": "19:00",
-          "jugada": ["24","11","06","03"]
+          "jugada": ["24","06","03"]
         }
       ]
     }
